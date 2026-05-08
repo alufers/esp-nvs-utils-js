@@ -1,0 +1,10 @@
+key,type,encoding,value
+integers,namespace,,
+u8_val,data,u8,255
+i8_val,data,i8,-128
+u16_val,data,u16,65535
+i16_val,data,i16,-32768
+u32_val,data,u32,4294967295
+i32_val,data,i32,-2147483648
+u64_val,data,u64,18446744073709551615
+i64_val,data,i64,-9223372036854775808

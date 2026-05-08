@@ -1,0 +1,13 @@
+key,type,encoding,value
+config,namespace,,
+timeout,data,u32,5000
+retries,data,u8,3
+name,data,string,ESP Device
+wifi,namespace,,
+ssid,data,string,MyNetwork
+channel,data,u8,6
+power,data,i8,-20
+storage,namespace,,
+used,data,u32,1024
+total,data,u32,4096
+label,data,string,NVS Store

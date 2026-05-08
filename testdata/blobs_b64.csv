@@ -1,0 +1,5 @@
+key,type,encoding,value
+b64blobs,namespace,,
+hello,data,base64,SGVsbG8gV29ybGQ=
+lorem,data,base64,TG9yZW0gaXBzdW0gZG9sb3Igc2l0IGFtZXQ=
+binary,data,base64,AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8=

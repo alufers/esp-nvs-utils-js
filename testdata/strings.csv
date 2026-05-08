@@ -1,0 +1,6 @@
+key,type,encoding,value
+strings,namespace,,
+short,data,string,hi
+long,data,string,The quick brown fox jumps over the lazy dog
+utf8,data,string,Héllo Wörld
+empty,data,string,

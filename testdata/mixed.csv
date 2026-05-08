@@ -1,0 +1,10 @@
+key,type,encoding,value
+mixed,namespace,,
+u8k,data,u8,128
+i8k,data,i8,-1
+u16k,data,u16,1000
+i16k,data,i16,-1000
+u32k,data,u32,100000
+i32k,data,i32,-100000
+strk,data,string,hello world
+blobk,data,hex2bin,CAFEBABE
